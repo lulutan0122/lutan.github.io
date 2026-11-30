@@ -17,7 +17,7 @@ redirect_from:
 Education
 ======
 * **Ph.D. Candidate in Analytical and Environmental Chemistry**, University of Montana, Missoula, MT, expected 2027
-  * Research focus: atmospheric chemistry, analytical instrumentation, volatile organic compounds (VOCs), particulate matter, emissions, and air-quality measurements.
+  * Research focus: atmospheric chemistry, analytical instrumentation (PTR-ToF-MS, etc.), volatile organic compounds (VOCs), particulate matter, prescribed fire emission measurement, mobile measurements.
 
 * **B.S. in Chemical Engineering and Technology**, Changsha University of Science and Technology, 2022
 
@@ -49,4 +49,5 @@ Professional Activities and Service
   * Atmospheric Pollution Research, 2025
   * Fire Technology, 2026
   * Atmospheric Chemistry and Physics, 2026
+  * Journal of Geophysical Research, 2026
 
