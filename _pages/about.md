@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. candidate in Atmospheric Chemistry at the University of Montana.
+I am a Ph.D. candidate in Atmospheric Chemistry advised by Prof.Hu and Prof. Yokelson at the University of Montana. I received my bachelor's degree in Chemical engineering from Changsha University of Science and Technology.
 
 My research focuses on atmospheric emissions and chemistry associated with biomass burning and volatile organic compounds (VOCs). I am particularly interested in prescribed fire emissions, air quality, atmospheric chemistry, chemical instrumentation, and field measurements.
 
