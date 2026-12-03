@@ -31,6 +31,7 @@ I am particularly interested in improving the quantitative interpretation of PTR
 
 My research also includes long-term and mobile measurements of urban and regional air quality in Missoula, Montana.
 Projects include:
-
+Analyze two years (2020–2021) of ambient PTR-ToF-MS measurements in Missoula, Montana (MSO), to characterize urban air quality, emission sources, and atmospheric chemistry.
+Contribute to collaborative field campaigns (SAMOZA, SLC-SOS, and FORZE) and environmental chamber experiments (SCENTS) through field sampling, atmospheric measurements, and quantitative data analysis.
 
 
